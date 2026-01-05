@@ -1,0 +1,7 @@
+*.o
+*.exe
+*.out
+*.elf
+*.pyc
+*.rc
+*.txt
